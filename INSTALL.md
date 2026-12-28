@@ -1,0 +1,13 @@
+# Install and verify RequestLine
+
+1. Follow the Android download link from the [official RequestLine website](https://requestline-5e609.web.app/promo.html) or the official release repository. Download the versioned APK and SHA256SUMS.txt from the same release. Do not install from unofficial mirrors.
+2. Verify the APK SHA-256: **54e291e91aa62947baf5c12e695fad575b39ac954cf85209880506a5f0c7102c**. On Windows: `Get-FileHash -Algorithm SHA256 -LiteralPath ".\RequestLine-1.0.15.apk"`. On macOS or Linux, use `shasum -a 256` or `sha256sum`. If the hash differs, stop and re-download from the official source.
+3. Optional Android SDK verification: `apksigner verify --verbose --print-certs RequestLine-1.0.15.apk`. Expected permanent signing certificate SHA-256: **89937c2f46f97cd7294ffec3734dd2e41d583976992182eeaee4b2cffbd26502**. APK signature schemes v2 and v3 and 16 KiB alignment were verified.
+4. Open the downloaded APK. Android may ask you to allow installation from that source. Keep Play Protect and other security protections enabled; if you choose to allow that one source, restore the setting afterward. If the device blocks normal supported installation or issues an unresolved security warning, stop and use the web app.
+5. Launch RequestLine. Explore the demo without an account or sign in/create a performer account. New account creation requires agreement to the [Terms of Use](https://requestline-5e609.web.app/terms.html); read the [Privacy Policy](https://requestline-5e609.web.app/privacy.html). You need internet for connected account/workspace features. Microphone access is for the guitar tuner; it is not required just to install.
+
+## Updates and platform limitations
+
+Compatible updates use the same package and certificate and a newer version code, so Android should offer an in-place update. If Android reports an incompatible signer, package or downgrade, do not uninstall or erase local data to force an update; contact RequestLine using the official site. Keep your private backups safe.
+
+This is a direct Android APK, not an app-store listing. Android 7.0/API 24 is the minimum version; availability also depends on device architecture and manufacturer settings. Regional Android developer-verification requirements may affect installation on certified devices. Check the official [Android developer verification guidance](https://developer.android.com/developer-verification) and [FAQ](https://developer.android.com/developer-verification/guides/faq); do not bypass installation safeguards. If installation is unavailable, use the web app. The web app does not provide native Android LAN stage synchronization or a qualified iPad/browser live follower.
